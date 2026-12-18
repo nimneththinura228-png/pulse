@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Pulse</string>
+    <string name="nav_dashboard">Overview</string>
+    <string name="nav_storage">Storage</string>
+    <string name="nav_ram">Memory</string>
+    <string name="nav_data">Data</string>
+    <string name="nav_report">Report</string>
+    <string name="privacy_badge">On-device only</string>
+    <string name="privacy_title">Private by design</string>
+    <string name="privacy_body">Pulse analyzes your memory, storage, and data usage strictly on this device. No files, app lists, or usage metrics ever leave your phone. There are no analytics SDKs, no trackers, and no ads.</string>
+    <string name="privacy_cta">Continue to Pulse</string>
+    <string name="ram_disclaimer">Temporary optimization: Stopping background apps frees RAM briefly, but Android or scheduled jobs may restart them automatically.</string>
+</resources>

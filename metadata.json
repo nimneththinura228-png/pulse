@@ -1,0 +1,6 @@
+{
+  "name": "Pulse",
+  "description": "Privacy-first on-device Android health dashboard, storage analyzer, RAM monitor, and data usage reporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
